@@ -1,0 +1,6 @@
+#include "Flutter/Release.xcconfig"
+#include "config/prod.xcconfig"
+
+FLUTTER_TARGET=lib/main.dart
+APP_DISPLAY_NAME=Cluemap
+PRODUCT_BUNDLE_IDENTIFIER=net.cluemap.app

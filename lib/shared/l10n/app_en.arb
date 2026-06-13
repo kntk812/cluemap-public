@@ -1,0 +1,348 @@
+{
+  "@@locale": "en",
+  "appTitle": "Cluemap",
+  "hello": "Hello",
+  "searchHint": "Search locations...",
+  "settings": "Settings",
+  "dm_list_title": "Messages",
+  "chat_conversation_title": "Conversation",
+  "chat_sample_conversation_title": "Sample conversation",
+  "chat_list_empty_title": "No messages yet",
+  "chat_list_empty_body": "Your conversations will appear here.",
+  "chat_list_load_error": "Could not load conversations.",
+  "chat_sync_failed_showing_cached": "Sync failed. Showing cached data.",
+  "chat_list_retry": "Retry",
+  "chat_group_default_name": "Group chat",
+  "chat_group_title_with_count": "{name} ({count})",
+  "@chat_group_title_with_count": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chat_dm_peer_unknown": "User",
+  "chat_message_hint": "Message",
+  "chat_messages_empty": "No messages yet.",
+  "chat_messages_load_error": "Could not load messages.",
+  "chat_send_failed": "Could not send message.",
+  "chat_send": "Send",
+  "chat_tab_talk": "Talk",
+  "chat_tab_posts": "Posts",
+  "chat_posts_placeholder": "Posts will appear here.",
+  "chat_group_no_channels": "No channels for this group yet.",
+  "chat_folder_uncategorized": "Uncategorized",
+  "chat_folder_empty": "This folder is empty.",
+  "chat_channels_load_error": "Could not load channels.",
+  "chat_thread_title": "CLUEMAP • Replies",
+  "chat_thread_root_not_found": "This message could not be found.",
+  "chat_thread_reply_count": "{count} replies",
+  "@chat_thread_reply_count": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chat_read_count": "Read {count}",
+  "@chat_read_count": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chat_read": "Read",
+  "chat_quote_deleted": "Quoted message is unavailable.",
+  "chat_quote_replying_to": "Replying with quote",
+  "chat_app_bar_search_messages": "Search loaded messages",
+  "chat_app_bar_add_participants": "New chat",
+  "chat_add_menu_create_dm": "Create DM",
+  "chat_add_menu_create_group": "Create group chat",
+  "chat_add_menu_create_folder": "Create folder",
+  "chat_folder_create_title": "Create folder",
+  "chat_folder_create_hint": "Folder name",
+  "chat_folder_create_submit": "Create",
+  "chat_folder_create_error": "Could not create folder.",
+  "chat_folder_more_actions": "Folder actions",
+  "chat_folder_delete_confirm": "Delete \"{name}\"?",
+  "@chat_folder_delete_confirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chat_folder_delete_submit": "Delete",
+  "chat_folder_delete_error": "Could not delete folder.",
+  "dm_folder_item_subtitle": "Open this folder to view chats.",
+  "dm_folder_item_count": "{count} chats",
+  "@dm_folder_item_count": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chat_add_users_title": "New chat",
+  "chat_add_users_search_hint": "Search by name or handle",
+  "chat_add_users_create": "Create",
+  "chat_add_users_empty": "No users available.",
+  "chat_add_users_load_error": "Could not load users.",
+  "chat_add_users_create_error": "Could not create the chat.",
+  "chat_messages_filter_sheet_title": "Filter messages",
+  "chat_messages_filter_clear": "Clear",
+  "chat_messages_filter_done": "Done",
+  "chat_messages_no_search_results": "No messages match this filter.",
+  "welcome_title": "Cluemap",
+  "welcome_message": "Welcome to your own new journey.",
+  "welcome_start": "Start",
+  "auth_pleaseAuthenticate": "Please authenticate",
+  "auth_phoneNumber": "Phone Number",
+  "auth_errorInvalidPhoneNumber": "Please enter your phone number in half-width digits",
+  "auth_errorPhoneNumberLength": "Incorrect number of digits.",
+  "auth_errorCorrectPhoneNumber": "Please enter a valid phone number",
+  "auth_errorSending": "An error occurred during transmission.",
+  "auth_errorTerms": "Could not open Terms of Service.",
+  "auth_errorPrivacy": "Could not open Privacy Policy.",
+  "auth_errorCommunityGuidelines": "Could not open Community Guidelines.",
+  "auth_termsListFinalSeparator": ", and ",
+  "auth_communityGuidelinesLink": "Community Guidelines",
+  "auth_termsPrefix": "By performing this operation, you agree to Cluemap's ",
+  "auth_termsLink": "Terms of Service",
+  "auth_privacyLink": "Privacy Policy",
+  "auth_termsSuffix": ".",
+  "auth_sendCode": "Send Verification Message",
+  "auth_enterCode": "Enter Code",
+  "auth_enterCodeDesc": "Please enter the 6-digit verification code sent by SMS",
+  "auth_errorInvalidCode": "Please enter the verification code in half-width digits",
+  "auth_resendError": "An error occurred while resending.",
+  "auth_resendSuccess": "Verification code resent",
+  "auth_resendButton": "Resend Code",
+  "auth_next": "Next",
+  "auth_createUser_complete": "Done",
+  "auth_createUser_finalizeError": "Could not save your profile. Please try again.",
+  "auth_createUser_profileRefreshError": "Your profile was saved, but we couldn't refresh it. Please try again.",
+  "auth_createUser_saving": "Saving…",
+  "auth_createUser_avatarUploadFailed": "Could not upload your profile photo. Your profile was saved without it.",
+  "auth_createUser_avatarSourceCamera": "Camera",
+  "auth_createUser_avatarSourceGallery": "Photo library",
+  "auth_createUser_cropTitle": "Adjust photo",
+  "auth_selectCountry": "Select Country/Region",
+  "auth_searchCountry": "Search country name or code",
+  "auth_createUser_step1_title": "Please tell us your name",
+  "auth_createUser_nameLabel": "Name",
+  "auth_createUser_nameHint": "Name shown on your profile",
+  "auth_createUser_errorNameEmpty": "Please enter your name",
+  "auth_createUser_errorNameTooLong": "Name must be {max} characters or less",
+  "@auth_createUser_errorNameTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "auth_createUser_step2_title": "Please enter your date of birth",
+  "auth_createUser_step2_subtitle": "We use this to keep the app appropriate for your age.",
+  "auth_createUser_birthdateLabel": "Birthdate",
+  "auth_createUser_birthdateHint": "Select your birthdate",
+  "auth_createUser_birthdateSelect": "Pick a date",
+  "auth_createUser_birthdateLockedNotice": "This cannot be changed after you complete your profile.",
+  "auth_createUser_birthdatePickerDone": "Done",
+  "auth_createUser_birthdatePickerCancel": "Cancel",
+  "auth_createUser_birthdateAgeConfirm": "I am {age} years old.",
+  "@auth_createUser_birthdateAgeConfirm": {
+    "placeholders": {
+      "age": {
+        "type": "int"
+      }
+    }
+  },
+  "auth_createUser_errorBirthdateEmpty": "Please select your birthdate",
+  "auth_createUser_errorBirthdateInFuture": "You can't select a future date",
+  "auth_createUser_errorBirthdateTooYoung": "You must be 13 or older to use this service",
+  "auth_createUser_errorBirthdateTooOld": "Please select a birthdate within {maxAge} years",
+  "@auth_createUser_errorBirthdateTooOld": {
+    "placeholders": {
+      "maxAge": {
+        "type": "int"
+      }
+    }
+  },
+  "auth_createUser_step3_title": "Set a profile photo (optional)",
+  "auth_createUser_photoHint": "You can change it later",
+  "auth_createUser_photoSelect": "Choose photo",
+  "auth_createUser_photoChange": "Change photo",
+  "auth_createUser_photoRemove": "Remove photo",
+  "auth_skip": "Skip",
+  "home_searchPlaceholder": "Where do you want to go?",
+  "home_sheetPoc_openSheetB": "Open Sheet B",
+  "home_sheetPoc_back": "Back",
+  "nav_home": "Home",
+  "nav_explorer": "Explorer",
+  "nav_add": "Create",
+  "nav_mail": "Mail",
+  "nav_calendar": "Calendar",
+  "nav_talk": "Talk",
+  "nav_plan": "Plan",
+  "nav_account": "Account",
+  "account_loading": "Account (Loading)",
+  "account_title": "Account",
+  "account_logout": "Logout",
+  "account_delete": "Delete Account",
+  "account_deleteConfirm": "Are you sure you want to delete your account?\nThis operation cannot be undone.",
+  "account_cancel": "Cancel",
+  "account_confirmDelete": "Delete",
+  "account_errorDelete": "Failed to delete account: {error}",
+  "@account_errorDelete": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "account_settings_title": "Account settings",
+  "account_settings_language": "Language",
+  "account_settings_languageEnglish": "English",
+  "account_settings_languageJapanese": "Japanese",
+  "account_settings_sectionAccount": "Account",
+  "account_settings_sectionLegal": "Legal",
+  "account_profile_tabPosts": "Posts",
+  "account_profile_tabProfile": "Profile",
+  "account_posts_emptyTitle": "No photo posts yet",
+  "account_posts_emptyBody": "Posts with images will appear here.",
+  "account_profile_dataEmpty": "No profile details to show.",
+  "account_profile_loadError": "Could not load profile.",
+  "account_profile_statPosts": "Posts",
+  "account_profile_statMeets": "Meets",
+  "account_profile_statFollowers": "Followers",
+  "account_profile_avatarRemove": "Remove profile photo",
+  "account_profile_avatarRemoveDialogBody": "Your current profile photo will be removed.",
+  "account_profile_avatarUpdateFailed": "Could not update profile photo.",
+  "account_posts_layoutList": "List",
+  "account_posts_layoutGrid": "Grid",
+  "account_posts_showAsList": "Show as list",
+  "account_posts_showAsGrid": "Show as grid",
+  "location_custom": "Custom Location",
+  "location_category": "Location",
+  "location_route": "Route",
+  "location_post": "Post",
+  "location_search": "Search",
+  "map_placeResolveFailed": "Could not get coordinates for this place. Try another suggestion.",
+  "route_car": "Car",
+  "route_walk": "Walk",
+  "route_bike": "Bike",
+  "route_transit": "Transit",
+  "route_startNavi": "Start Navi",
+  "route_waypointOrigin": "Origin",
+  "route_naviStartFailed": "Could not start navigation.",
+  "route_naviRequiresFullRebuild": "Fully stop the app and run it again. Hot restart does not load turn-by-turn navigation.",
+  "route_via": "Waypoint",
+  "route_directions": "Directions",
+  "location_permission_modal_title": "Your place on the map",
+  "location_permission_modal_body": "See where you are and plan routes from your current spot. Cluemap uses your location to make the map feel personal and effortless.",
+  "location_permission_modal_allowButton": "Allow location access",
+  "location_permission_modal_dontShowAgain": "Don't show this again",
+  "offline_modal_title": "You're offline right now",
+  "offline_modal_body": "A network connection is required to load new map and place data. Please check your connection and try again.",
+  "offline_modal_okButton": "OK",
+  "route_locationPermissionDenied": "Allow location access to view routes.",
+  "route_locationPermissionPermanentlyDenied": "Location access is turned off. Enable it in Settings.",
+  "route_locationServiceDisabled": "Turn on location services to plan a route.",
+  "route_locationUnavailable": "Could not get your current location. Please try again.",
+  "route_openSettings": "Settings",
+  "route_stepEmpty": "—",
+  "route_loadFailed": "Could not load this route.",
+  "route_retry": "Retry",
+  "route_tryAnotherMode": "Try another mode",
+  "route_openInExternalMaps": "Open in Maps",
+  "route_transitNotConfigured": "Transit routing is not available in this build.",
+  "route_durationMinutes": "{minutes} min",
+  "@route_durationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "route_durationHoursMinutes": "{hours} h {minutes} min",
+  "@route_durationHoursMinutes": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "route_distanceKilometers": "{km} km",
+  "@route_distanceKilometers": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "route_distanceMeters": "{m} m",
+  "@route_distanceMeters": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "image_preview": "Image Preview",
+  "image_addDescription": "Add description (optional)",
+  "image_flashNotSupported": "This camera may not support flash",
+  "image_errorCapture": "Capture error: {error}",
+  "@image_errorCapture": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "agent_camera": "Camera",
+  "agent_gallery": "Gallery",
+  "agent_newChat": "New Chat",
+  "agent_thinkingSteps": "Thinking Steps",
+  "agent_error_general": "An error occurred while communicating with the agent. Please try again later.",
+  "common_inputPlaceholder": "Enter message...",
+  "common_comingSoon": "Coming Soon...",
+  "common_separator": ", ",
+  "location_unknown": "Unknown Location",
+  "agent_error_network": "Network error occurred.",
+  "agent_error_general": "An error occurred.",
+  "auth_createUser_step4_title": "What is your purpose for using Cluemap?",
+  "auth_createUser_step4_instruction": "Select all that apply.",
+  "auth_createUser_step4_option_travelCompanions": "Find travel companions",
+  "auth_createUser_step4_option_playmates": "Find people to hang out with",
+  "auth_createUser_step4_option_killTime": "Passing time",
+  "auth_createUser_step4_option_romance": "Also interested in dating",
+  "auth_createUser_step4_option_travelJournal": "Keep a record of my travels",
+  "auth_createUser_step4_option_spotSearch": "Search for spots",
+  "auth_createUser_step4_option_browseApp": "Just want to look around the app",
+  "auth_createUser_step5_title": "One more",
+  "auth_createUser_step5_question": "What are you looking for on this trip?",
+  "auth_createUser_step5_option_relax": "Relax",
+  "auth_createUser_step5_option_eat": "Food",
+  "auth_createUser_step5_option_discover": "Discover",
+  "post_card_authorUnknown": "Unknown user",
+  "post_author_openProfile": "View profile",
+  "post_delete_confirm_title": "Delete post",
+  "post_delete_confirm_body": "Are you sure you want to delete this post?",
+  "post_delete_confirm_action": "Delete",
+  "post_delete_success": "Post deleted.",
+  "post_delete_error": "Could not delete the post.",
+  "calendar_day_today": "Today",
+  "calendar_day_tomorrow": "Tomorrow",
+  "calendar_header_search": "Search",
+  "calendar_header_add": "Add",
+  "calendar_coming_soon": "Coming soon",
+  "calendar_posts_loadError": "Failed to load posts",
+  "calendar_posts_empty_hint": "No posts"
+}

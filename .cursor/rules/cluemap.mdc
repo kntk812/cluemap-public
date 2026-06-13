@@ -1,0 +1,45 @@
+---
+description: Cluemap project rules (theme, deps, l10n, icons, text styles, loading, naming)
+alwaysApply: true
+---
+
+# Cluemap project rules
+
+## Theme and styling
+
+Do not hardcode colors or text styles. Always use `Theme.of(context)` or refer to:
+
+- `lib/shared/theme/light_theme.dart`
+- `lib/shared/theme/dark_theme.dart`
+
+## Dependencies
+
+Before adding a new package, check whether the need can be met with existing dependencies in `pubspec.yaml`, and propose that first.
+
+## Icons
+
+Use **Material Symbols** for icons, via `material_symbols_icons` (see `pubspec.yaml`: `material_symbols_icons: ^4.2892.0`). Import `package:material_symbols_icons/symbols.dart` and use `Symbols.*` (or the package’s icon widgets as documented). Prefer this over `Icons.*` from `material.dart` unless there is a strong reason.
+
+## design
+
+modern, minimal, Instagram-like
+
+## Localization
+
+For all non-user-generated copy (anything other than variable text such as user posts), use `lib/shared/l10n/` (e.g. generated `AppLocalizations`). This includes dialogs, snack bars, sheet titles, and button labels — not only page body copy.
+
+## Text styles
+
+Prefer `Theme.of(context).textTheme` (with `copyWith` when needed) over ad-hoc `TextStyle(...)` that duplicate sizes/weights already defined in `light_theme.dart` / `dark_theme.dart`.
+
+## Loading and busy states
+
+Use a single consistent pattern for loading indicators (e.g. themed `CircularProgressIndicator` or one shared widget). Avoid mixing unrelated spinners with different colors unless intentional.
+
+## Naming
+
+Be consistent with widget class names: either use a `Widget` prefix for presentation-only widgets project-wide, or prefer feature-centric names (`PostCard`, `SheetRoute`) without the prefix — do not mix both styles in the same feature area without reason.
+
+## Duplicated UI chrome
+
+When the same `BoxDecoration` / layered `BoxShadow` / sheet scaffold pattern appears in more than one place, extract a small shared widget or theme helper instead of copying blocks.

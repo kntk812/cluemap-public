@@ -1,0 +1,83 @@
+- 03 Account（Account Page, Profile, Setting）
+    - [x] Appbar
+        - [x] `users.handle`をtitleとして表示
+        - [x] Actionsに Symbol mail, menuを追加（※mail は `/profile/:id` プッシュ時のみ。タブは下部ナビの mail を利用）
+    - [x] `users.name`, `users.icon`, `users.handle`UIを修正
+    - [x] 投稿/プロフィール tabを作成する。
+    - [x] 投稿 tabで、投稿を一覧を表示 (とりあえず、icon/nameなしで画像のみ表示)
+    - [x] プロフィール tabを開いたら、`profiles`を取得（カウンタ + `profile_data`）
+    - [x] 起動時に取得するデータを整理（`users` は起動時、`profiles` はプロフィールタブで取得、など役割分担して二重取得を防ぐ）
+    - **投稿のカレンダー表示（開発工程）**
+        - **方針**: 投稿を日付軸の SNS タイムライン／カレンダーとして扱う。表示形式は **① 日**／**② 月**／**③ 横に約3列のグリッド** の3種類を想定し、段階的に積み上げる。
+        - **0. データ・モデル**
+            - [x] プロフィール用の投稿一覧 API（または既存クエリ）を `created_at` 降順で取得できるようにする（実装は `posts.post_at` 降順 + `post_images` バッチ）
+            - [x] クライアントで「日付（ローカル日）ごとにグループ化」するヘルパー（`DateTime` → その日の投稿リスト）
+        - **1. リスト基盤（最小スコープ）**
+            - [x] 投稿 tab に **画像のみ** の一覧（上記チェックと同一）
+            - [x] 投稿ブロックの間に **日付ヘッダー**（同じ日は1回だけ表示）
+        - **2. 表示モードの切替 UI**
+            - [ ] **サイドバー**（Drawer）または **AppBar のメニュー** で「日／月／グリッド」を切替（初版はどちらか一方に統一してよい）（※現状は投稿タブ内で **リスト／グリッド** のみ。日／月モードは未実装）
+            - [x] 選択中の表示モードを状態管理（Riverpod 等）で保持
+        - **3. 日ビュー**
+            - [ ] 選択した **1日分** の投稿を縦スクロール（前日／翌日、または日付ピッカーで移動）
+        - **4. 月ビュー**
+            - [ ] **月カレンダー**（グリッド）を表示し、投稿がある日にドットや件数などのインジケータ
+            - [ ] 日付タップでその日の投稿一覧（または日ビュー）へ遷移
+        - **5. グリッドビュー（横約3列）**
+            - [x] `GridView` / `SliverGrid` で **crossAxisCount ≈ 3**（画面幅に応じて 2〜4 に調整可）
+            - [x] サムネイルの aspect・クロップは既存 `AppImage`／デザイン方針に合わせる
+        - **6. 仕上げ**
+            - [x] 投稿ゼロの日・月の **空状態** UI（投稿一覧ゼロ件の空状態まで実装。月ビュー用は未）
+            - [ ] 大量投稿時の **ページング or 遅延読み込み**（必要になったら）
+    - **プロフィールデータの仕様・RLS・競合・エラー（決定・実装前に必須）**
+        - [x] **RLS**: `users/profiles/relationship_tags` は RLS 有効。`profiles` は select 公開 / update は本人のみ（01-profile でDB側は導入済み）
+        - [ ] `profiles` の insert/delete を直叩きしない方針なら、Account 画面側は RPC/Edge 経由に統一（初回作成など）
+        - [ ] **`profile_data` 形**: **カードキー（トップ）→ 項目キー（2階層）→ `{ val, type?, ... }`**。全体の深さは **最大3階層**（`val` 内のネストは **最大1段**まで。それ以上は保存時に弾くかフラット化）。
+        - [ ] **保存前検証**: 上記に合わないキー・型は **正規化 or 拒否**のどちらかに統一（推奨: **拒否 + エラー表示**でデバッグしやすくする）。
+        - [x] **読み込み時**: 一部破損していてもアプリが落ちないよう、**不正カードはスキップ**し可能な範囲で表示（ログは残す）。
+        - [x] **UI 上限（初版）**: カード数 **最大50**。1カードあたり項目 **最大30**。超過は **折りたたみ**または「もっと見る」（どちらかに統一）（※超過は切り捨て + `debugPrint`。折りたたみ UI は未）
+        - [ ] **手入力・フォーカス離脱保存**: 保存失敗時は **入力を保持**し Snackbar + 再試行。**保存中は連打防止**（ボタン/フィールドのロック）。
+        - [ ] **AI Accept の競合**: Accept 直前に **`profiles` を再取得**し、取得した `profile_data` が AI の **`oldProfileData` と一致しない**場合は **マージしない**。ダイアログで **再取得して提案をやり直す / キャンセル**のみ（初版はシンプル優先）。
+        - [ ] **AI 差分プレビュー**: 変更は **`cardKey.itemKey` 単位**で一覧。表示件数 **最大50**。超過は「他 N 件」と要約。
+        - [ ] **Accept 後の同期**: **DB の `profiles` を正**とする。更新成功後に **Riverpod 等で該当ユーザーのプロフィール状態を無効化**し、開いている画面も更新。自分用は **Realtime 必須にしない**（成功レスポンスで十分。後から購読追加は可）。
+    - [x] `profiles.profile_data`を元にプロフィールを描画（読み取り専用）
+        - [x] 描画するための、新しいファイル・新しいWidgetを作成(スクロール可に)
+        - [x] トップレベルのデータごとにカードを生成
+        - [x] カード内に項目・データごとにデータを表示 (とりあえず、Textのみ)
+        - 自分のプロフィールの場合、
+            - [ ] 全てのCard Name,項目名(item name), valを押すと、そのtextを、contenteditable='plaintext-only'のように修正可能に
+            - [ ] Focusが離れると、profile_dataを更新。もし編集箇所がvalで空文字なら、削除。
+            - [ ] profileの一番下に add iconを配置。クリックで新しいcardを生成。デフォルトは、'Non card name'/'Non item name'/'Non val'
+            - [ ] cardの一番下に、add iconを配置。クリックで新しい項目を生成。デフォルトは、'Non item name'/'Non val'
+            - [ ] プロフィールの右上、cardの右上、にedit iconを配置。
+            - [ ] プロフィールの右上のEditをクリックすると、Cardのsort, 左スライドで削除が可能。
+            - [ ] Cardの右上のEditをクリックすると、itemのsort, 左スライドで削除が可能。
+            **後回し可**
+            - [ ] valをeditするときだけ、keyboardの上部にtoolbarを表示。
+            - [ ] toolbarには、place, music, film, linkがある。
+            - [ ] place, music, filmをタップした時だけ、上部に枠なしの検索barのあるmodalを表示
+            - [ ] FocusScope.of(context).nextFocus();でfocusを切り替える。
+            - [ ] Place > Mapboxのsuggestを使用して、検索された箇所を表示する。(categoryなどは非表示) 
+            - [ ] 検索候補について、
+            - [ ] Music > spotifyのAPIでsuggest作成 + Odesli
+            - [ ] Film > TMDB APIでsuggest作成
+            - [ ] link > urlを入力すると、urlかリンクTextにするか選べる。
+            - [ ] FocusScope.of(context).previousFocus();で戻った先に添付する。
+            - [ ] Film, musicについては、画像があるので、block要素扱いでいいと思う。
+            ※ toolbarについては、lib/features/post/page_create_post.dartで再利用予定
+            **AgentのMarkdown表示が可能になったら**
+            - [ ] 右上 edit iconの右にchat iconを表示。
+            - [ ] chat iconをタップすると、スライドでagent sheetが起動。
+            - [ ] function callingでprofileを修正可能にする。
+            - [ ] markdown内に含めると長くなるので、プレビュー, 元のval > 新のvalを薄く編集箇所をtextで表示, 拒否と承認の2つのボタンが配置されたカードをmarkdown内で表示
+            - [ ] 編集箇所を既存のprofile_dataに適応するロジックを作成
+                1. AIが返した 変更前 oldProfileData と 変更後 newProfileData を用意
+                2. profile_data のトップレベルキー（カード）ごとに比較
+                3. 変わっていたカードの中だけ、2階層目の項目キーを比較
+                4. UIは「項目単位（cardKey.itemKey）」でハイライトすればOK（3階層目の差分まで見せなくてよい）
+            - [ ] プレビューを押すと、page_preview_edit_profile.dartに遷移
+            - [ ] まずは、既存のprofileを描画
+            - [ ] そのあと、ハイライト表示
+            - [ ] Acceptで、デバイス・databaseを更新。もし、自分のprofileを表示中なら、そちらも更新する。
+            - [ ] Accept は上記「AI Accept の競合」と同じ手順（再取得→一致確認→書き込み）に合わせる。
+

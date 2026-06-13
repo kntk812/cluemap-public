@@ -1,0 +1,351 @@
+{
+  "@@locale": "ja",
+  "appTitle": "Cluemap",
+  "hello": "こんにちは",
+  "@hello": {
+    "description": "挨拶のメッセージ"
+  },
+  "searchHint": "場所を検索...",
+  "settings": "設定",
+  "dm_list_title": "メッセージ",
+  "chat_conversation_title": "会話",
+  "chat_sample_conversation_title": "サンプル会話",
+  "chat_list_empty_title": "まだメッセージがありません",
+  "chat_list_empty_body": "会話はここに表示されます。",
+  "chat_list_load_error": "会話を読み込めませんでした。",
+  "chat_sync_failed_showing_cached": "同期に失敗したため、保存済みデータを表示しています。",
+  "chat_list_retry": "再試行",
+  "chat_group_default_name": "グループ",
+  "chat_group_title_with_count": "{name}（{count}）",
+  "@chat_group_title_with_count": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chat_dm_peer_unknown": "ユーザー",
+  "chat_message_hint": "メッセージ",
+  "chat_messages_empty": "まだメッセージがありません",
+  "chat_messages_load_error": "メッセージを読み込めませんでした。",
+  "chat_send_failed": "送信できませんでした。",
+  "chat_send": "送信",
+  "chat_tab_talk": "トーク",
+  "chat_tab_posts": "投稿",
+  "chat_posts_placeholder": "投稿はここに表示されます。",
+  "chat_group_no_channels": "このグループにチャンネルがありません。",
+  "chat_folder_uncategorized": "未分類",
+  "chat_folder_empty": "このフォルダは空です。",
+  "chat_channels_load_error": "チャンネルを読み込めませんでした。",
+  "chat_thread_title": "CLUEMAP • 返信",
+  "chat_thread_root_not_found": "メッセージが見つかりませんでした。",
+  "chat_thread_reply_count": "{count}件の返信",
+  "@chat_thread_reply_count": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chat_read_count": "既読{count}",
+  "@chat_read_count": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chat_read": "既読",
+  "chat_quote_deleted": "引用元メッセージは利用できません。",
+  "chat_quote_replying_to": "引用して返信中",
+  "chat_app_bar_search_messages": "表示中のメッセージを検索",
+  "chat_app_bar_add_participants": "新しいチャット",
+  "chat_add_menu_create_dm": "DMを作成",
+  "chat_add_menu_create_group": "グループチャットを作成",
+  "chat_add_menu_create_folder": "フォルダを作成",
+  "chat_folder_create_title": "フォルダを作成",
+  "chat_folder_create_hint": "フォルダ名",
+  "chat_folder_create_submit": "作成",
+  "chat_folder_create_error": "フォルダを作成できませんでした。",
+  "chat_folder_more_actions": "フォルダ操作",
+  "chat_folder_delete_confirm": "「{name}」を削除してよろしいですか？",
+  "@chat_folder_delete_confirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chat_folder_delete_submit": "削除",
+  "chat_folder_delete_error": "フォルダを削除できませんでした。",
+  "dm_folder_item_subtitle": "このフォルダを開くと、チャット一覧が表示されます。",
+  "dm_folder_item_count": "{count}件のチャット",
+  "@dm_folder_item_count": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chat_add_users_title": "新しいチャット",
+  "chat_add_users_search_hint": "名前またはユーザー名で検索",
+  "chat_add_users_create": "作成",
+  "chat_add_users_empty": "表示できるユーザーがいません。",
+  "chat_add_users_load_error": "ユーザーを読み込めませんでした。",
+  "chat_add_users_create_error": "チャットを作成できませんでした。",
+  "chat_messages_filter_sheet_title": "メッセージを絞り込み",
+  "chat_messages_filter_clear": "クリア",
+  "chat_messages_filter_done": "完了",
+  "chat_messages_no_search_results": "一致するメッセージがありません。",
+  "welcome_title": "くるーまっぷ",
+  "welcome_message": "あなただけの新しい旅へようこそ。",
+  "welcome_start": "はじめる",
+  "auth_pleaseAuthenticate": "認証を行ってください",
+  "auth_phoneNumber": "電話番号",
+  "auth_errorInvalidPhoneNumber": "半角数字で電話番号を入力してください",
+  "auth_errorPhoneNumberLength": "電話番号の桁数が正しくありません。",
+  "auth_errorCorrectPhoneNumber": "正しい電話番号を入力してください",
+  "auth_errorSending": "送信中にエラーが発生しました。",
+  "auth_errorTerms": "利用規約を開けませんでした。",
+  "auth_errorPrivacy": "プライバシーポリシーを開けませんでした。",
+  "auth_errorCommunityGuidelines": "コミュニティガイドラインを開けませんでした。",
+  "auth_termsListFinalSeparator": "、および",
+  "auth_communityGuidelinesLink": "コミュニティガイドライン",
+  "auth_termsPrefix": "この操作を行うと、Cluemapの",
+  "auth_termsLink": "利用規約",
+  "auth_privacyLink": "プライバシーポリシー",
+  "auth_termsSuffix": "に同意したものとみなします。",
+  "auth_sendCode": "認証メッセージを送信",
+  "auth_enterCode": "コードを入力",
+  "auth_enterCodeDesc": "SMSで届いた6桁の認証コードを入力してください",
+  "auth_errorInvalidCode": "半角数字で認証コードを入力してください",
+  "auth_resendError": "再送信中にエラーが発生しました。",
+  "auth_resendSuccess": "認証コードを再送信しました",
+  "auth_resendButton": "コードを再送信",
+  "auth_next": "次へ",
+  "auth_createUser_complete": "完成",
+  "auth_createUser_finalizeError": "プロフィールを保存できませんでした。もう一度お試しください。",
+  "auth_createUser_profileRefreshError": "保存は完了しましたが、情報を更新できませんでした。もう一度お試しください。",
+  "auth_createUser_saving": "保存中…",
+  "auth_createUser_avatarUploadFailed": "プロフィール写真をアップロードできませんでした。写真なしで登録を完了しました。",
+  "auth_createUser_avatarSourceCamera": "カメラ",
+  "auth_createUser_avatarSourceGallery": "フォトライブラリ",
+  "auth_createUser_cropTitle": "写真を調整",
+  "auth_selectCountry": "国/地域を選択",
+  "auth_searchCountry": "国名、コードを検索",
+  "auth_createUser_step1_title": "名前を教えてください",
+  "auth_createUser_nameLabel": "名前",
+  "auth_createUser_nameHint": "プロフィールに表示する名前",
+  "auth_createUser_errorNameEmpty": "名前を入力してください",
+  "auth_createUser_errorNameTooLong": "名前は{max}文字以内で入力してください",
+  "@auth_createUser_errorNameTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "auth_createUser_step2_title": "生年月日を入力してください",
+  "auth_createUser_step2_subtitle": "年齢に応じた体験のために利用します。",
+  "auth_createUser_birthdateLabel": "誕生日",
+  "auth_createUser_birthdateHint": "誕生日を選択",
+  "auth_createUser_birthdateSelect": "日付を選択",
+  "auth_createUser_birthdateLockedNotice": "プロフィール完成後は変更できません。",
+  "auth_createUser_birthdatePickerDone": "完了",
+  "auth_createUser_birthdatePickerCancel": "キャンセル",
+  "auth_createUser_birthdateAgeConfirm": "私は{age}歳です。",
+  "@auth_createUser_birthdateAgeConfirm": {
+    "placeholders": {
+      "age": {
+        "type": "int"
+      }
+    }
+  },
+  "auth_createUser_errorBirthdateEmpty": "誕生日を選択してください",
+  "auth_createUser_errorBirthdateInFuture": "未来の日付は選択できません",
+  "auth_createUser_errorBirthdateTooYoung": "12歳以下はご利用できません",
+  "auth_createUser_errorBirthdateTooOld": "{maxAge}歳以下の誕生日を選択してください",
+  "@auth_createUser_errorBirthdateTooOld": {
+    "placeholders": {
+      "maxAge": {
+        "type": "int"
+      }
+    }
+  },
+  "auth_createUser_step3_title": "プロフィール画像を設定（任意）",
+  "auth_createUser_photoHint": "あとで変更できます",
+  "auth_createUser_photoSelect": "写真を選択",
+  "auth_createUser_photoChange": "写真を変更",
+  "auth_createUser_photoRemove": "写真を削除",
+  "auth_skip": "スキップ",
+  "home_searchPlaceholder": "どんな場所に行きたい？",
+  "home_sheetPoc_openSheetB": "シートBを開く",
+  "home_sheetPoc_back": "戻る",
+  "nav_home": "ホーム",
+  "nav_explorer": "探索",
+  "nav_add": "作成",
+  "nav_mail": "メール",
+  "nav_calendar": "カレンダー",
+  "nav_talk": "トーク",
+  "nav_plan": "プラン",
+  "nav_account": "アカウント",
+  "account_loading": "アカウント (読込中)",
+  "account_title": "アカウント",
+  "account_logout": "ログアウト",
+  "account_delete": "アカウント削除",
+  "account_deleteConfirm": "本当にアカウントを削除しますか？\nこの操作は取り消せません。",
+  "account_cancel": "キャンセル",
+  "account_confirmDelete": "削除する",
+  "account_errorDelete": "アカウントの削除に失敗しました: {error}",
+  "@account_errorDelete": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "account_settings_title": "アカウント設定",
+  "account_settings_language": "言語",
+  "account_settings_languageEnglish": "English",
+  "account_settings_languageJapanese": "日本語",
+  "account_settings_sectionAccount": "アカウント",
+  "account_settings_sectionLegal": "規約とポリシー",
+  "account_profile_tabPosts": "投稿",
+  "account_profile_tabProfile": "プロフィール",
+  "account_posts_emptyTitle": "写真付きの投稿はありません",
+  "account_posts_emptyBody": "画像のある投稿がここに表示されます。",
+  "account_profile_dataEmpty": "表示できるプロフィール情報がありません",
+  "account_profile_loadError": "プロフィールを読み込めませんでした。",
+  "account_profile_statPosts": "投稿",
+  "account_profile_statMeets": "ミート",
+  "account_profile_statFollowers": "フォロワー",
+  "account_profile_avatarRemove": "プロフィール画像を削除",
+  "account_profile_avatarRemoveDialogBody": "現在のプロフィール画像を削除します。",
+  "account_profile_avatarUpdateFailed": "プロフィール写真を更新できませんでした。",
+  "account_posts_layoutList": "リスト",
+  "account_posts_layoutGrid": "グリッド",
+  "account_posts_showAsList": "リスト表示に切り替え",
+  "account_posts_showAsGrid": "グリッド表示に切り替え",
+  "location_custom": "指定位置",
+  "location_category": "場所",
+  "location_route": "ルート",
+  "location_post": "投稿",
+  "location_search": "検索",
+  "map_placeResolveFailed": "場所の座標を取得できませんでした。別の候補を試してください。",
+  "route_car": "車",
+  "route_walk": "徒歩",
+  "route_bike": "自転車",
+  "route_transit": "公共交通",
+  "route_startNavi": "ナビ開始",
+  "route_waypointOrigin": "出発地",
+  "route_naviStartFailed": "ナビを開始できませんでした。",
+  "route_naviRequiresFullRebuild": "アプリを完全に終了してから再度実行してください。ホットリスタートではナビ機能が読み込まれません。",
+  "route_via": "経由地",
+  "route_directions": "道順",
+  "location_permission_modal_title": "地図でいまの場所を表示",
+  "location_permission_modal_body": "いまいる場所を地図上に示し、そこからルートを検索できます。Cluemap があなたの旅に寄り添うために、位置情報の許可をお願いします。",
+  "location_permission_modal_allowButton": "位置情報を許可する",
+  "location_permission_modal_dontShowAgain": "次回から表示しない",
+  "offline_modal_title": "現在オフラインです",
+  "offline_modal_body": "地図やスポットの最新情報を読み込むにはネットワーク接続が必要です。接続を確認してからもう一度お試しください。",
+  "offline_modal_okButton": "OK",
+  "route_locationPermissionDenied": "ルート表示には位置情報の許可が必要です。",
+  "route_locationPermissionPermanentlyDenied": "位置情報がオフです。設定から許可してください。",
+  "route_locationServiceDisabled": "端末の位置情報サービスがオフです。オンにするとルートを表示できます。",
+  "route_locationUnavailable": "現在地を取得できませんでした。もう一度お試しください。",
+  "route_openSettings": "設定",
+  "route_stepEmpty": "—",
+  "route_loadFailed": "ルートを読み込めませんでした。",
+  "route_retry": "再試行",
+  "route_tryAnotherMode": "別の手段で試す",
+  "route_openInExternalMaps": "地図アプリで開く",
+  "route_transitNotConfigured": "この環境では公共交通のルートを利用できません。",
+  "route_durationMinutes": "{minutes}分",
+  "@route_durationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "route_durationHoursMinutes": "{hours}時間{minutes}分",
+  "@route_durationHoursMinutes": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "route_distanceKilometers": "{km} km",
+  "@route_distanceKilometers": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "route_distanceMeters": "{m} m",
+  "@route_distanceMeters": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "image_preview": "画像プレビュー",
+  "image_addDescription": "説明を追加（任意）",
+  "image_flashNotSupported": "このカメラはフラッシュに対応していない可能性があります",
+  "image_errorCapture": "撮影エラー: {error}",
+  "@image_errorCapture": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "agent_camera": "カメラ",
+  "agent_gallery": "ギャラリー",
+  "agent_newChat": "新しいチャット",
+  "agent_thinkingSteps": "思考ステップ",
+  "agent_error_general": "エージェントとの通信中にエラーが発生しました。しばらくしてからもう一度お試しください。",
+  "common_inputPlaceholder": "メッセージを入力...",
+  "common_comingSoon": "準備中...",
+  "common_separator": "、",
+  "location_unknown": "不明な場所",
+  "agent_error_network": "通信エラーが発生しました。",
+  "agent_error_general": "エラーが発生しました。",
+  "auth_createUser_step4_title": "Cluemapを利用する目的は何ですか？",
+  "auth_createUser_step4_instruction": "該当するものをすべて選択してください",
+  "auth_createUser_step4_option_travelCompanions": "旅仲間を探したい",
+  "auth_createUser_step4_option_playmates": "一緒に遊べる人を見つけたい",
+  "auth_createUser_step4_option_killTime": "暇つぶし",
+  "auth_createUser_step4_option_romance": "恋愛の出会いも見つけたい",
+  "auth_createUser_step4_option_travelJournal": "旅の記録を残したい",
+  "auth_createUser_step4_option_spotSearch": "スポットの検索をしたい",
+  "auth_createUser_step4_option_browseApp": "とりあえずアプリを見てみたい",
+  "auth_createUser_step5_title": "もうひとつ",
+  "auth_createUser_step5_question": "今回の旅で重視したいことは？",
+  "auth_createUser_step5_option_relax": "のんびり",
+  "auth_createUser_step5_option_eat": "グルメ",
+  "auth_createUser_step5_option_discover": "発見",
+  "post_card_authorUnknown": "不明なユーザー",
+  "post_author_openProfile": "プロフィールを表示",
+  "post_delete_confirm_title": "投稿を削除",
+  "post_delete_confirm_body": "この投稿を削除してよろしいですか？",
+  "post_delete_confirm_action": "削除",
+  "post_delete_success": "投稿を削除しました",
+  "post_delete_error": "投稿を削除できませんでした。",
+  "calendar_day_today": "今日",
+  "calendar_day_tomorrow": "明日",
+  "calendar_header_search": "検索",
+  "calendar_header_add": "追加",
+  "calendar_coming_soon": "準備中",
+  "calendar_posts_loadError": "読み込みに失敗しました",
+  "calendar_posts_empty_hint": "投稿がありません"
+}

@@ -1,0 +1,99 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+def dartEnvironmentVariables = [:]
+if (project.hasProperty('dart-defines')) {
+    dartEnvironmentVariables = project.property('dart-defines')
+        .split(',')
+        .collectEntries { entry ->
+            def pair = new String(entry.decodeBase64(), 'UTF-8').split('=')
+            if (pair.length == 2) {
+                [(pair.first()): pair.last()]
+            } else {
+                [(pair.first()): '']
+            }
+        }
+}
+
+def loadEnv(String path) {
+    def env = [:]
+    def file = rootProject.file(path)
+    if (file.exists()) {
+        file.eachLine { line ->
+            if (line.contains('=')) {
+                def parts = line.tokenize('=')
+                if (parts.size() >= 2) {
+                    env[parts[0]] = parts[1]
+                }
+            }
+        }
+    }
+    return env
+}
+
+def devEnv = loadEnv("../assets/env/.env.dev")
+def prodEnv = loadEnv("../assets/env/.env.prod")
+
+android {
+    namespace = "net.cluemap.app"
+    compileSdk = 36
+    ndkVersion = flutter.ndkVersion
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+        jvmTarget = JavaVersion.VERSION_1_8
+    }
+
+    defaultConfig {
+        applicationId = "net.cluemap.app"
+        minSdkVersion = flutter.minSdkVersion
+        targetSdk = 35
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+    }
+
+    flavorDimensions "default"
+    productFlavors {
+        dev {
+            dimension "default"
+            applicationIdSuffix ".dev"
+            resValue "string", "app_name", "Cluemap Dev"
+            manifestPlaceholders = [
+                appName: "Cluemap Dev",
+                mapboxToken: devEnv['MAPBOX_PUBLIC_TOKEN']
+            ]
+        }
+        prod {
+            dimension "default"
+            resValue "string", "app_name", "Cluemap"
+            manifestPlaceholders = [
+                appName: "Cluemap",
+                mapboxToken: prodEnv['MAPBOX_PUBLIC_TOKEN']
+            ]
+        }
+    }
+
+    buildTypes {
+        release {
+            // TODO: Add your own signing config for the release build.
+            // Signing with the debug keys for now, so `flutter run --release` works.
+            signingConfig = signingConfigs.debug
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+}

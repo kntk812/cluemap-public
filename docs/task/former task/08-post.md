@@ -1,0 +1,13 @@
+- 08 Post 機能
+    - lib/features/post/page_create_post.dart UI改善
+        - [ ] rate star, title Formを配置
+        - [ ] contentを入力した際に、#tagに自動反応・style変更するロジックを追加
+        - [ ] 配置やレイアウト等のUIを修正
+    - lib/features/post/widget_post.dart UI改善
+        - [ ] postのoverlayの黒を抑える
+        - [ ] postの比率調整
+        - [ ] PostにUser, Icon, menuを追加 (まだデータとは連携しない)
+    - 
+    - 投稿ユーザーのProfileを表示
+    - Post tableに total_reaction,
+
